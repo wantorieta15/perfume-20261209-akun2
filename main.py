@@ -8,11 +8,11 @@ to /output/entry.txt. Stdlib only. Gate: UTF-8 text of 1-280 characters.
 import os
 
 ENTRY = (
-    "Madam Moiselle, 30ml alcohol, drops: top: bergamot 12, orange 8, "
-    "mandarin 6, orange blossom 5; heart: Turkish rose 6, jasmine 5, "
-    "ylang ylang 4, mimosa 3; base: patchouli 4, vanilla 4, vetiver 3, "
-    "tonka 2, opoponax 2, white musk 3. Shake; age 21d dark; strain. "
-    "Patch-test first."
+    "Madam Moiselle, 30ml alcohol, drops: top bergamot 10, orange 8, "
+    "mandarin 5, orange blossom 4; heart Turkish rose 6, jasmine 5, "
+    "ylang ylang 4, mimosa 3; base patchouli 5, vanilla 4, vetiver 3, "
+    "tonka 2, opoponax 2, white musk 3. Shake daily; age 21d dark; "
+    "strain. Patch-test first."
 )
 
 
